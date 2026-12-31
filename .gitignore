@@ -1,0 +1,12 @@
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+.DS_Store
+
+# Dataset files
+dataset/
+output/cleaned_data.csv
